@@ -1,3 +1,13 @@
+## Motivation
+
+We chose Challenge 31 - PolyShell because we find the core problem of approximating concave polygon shapes with simpler ones, while ensuring the original shape is entirely encompassed, incredibly interesting. It presents a unique algorithmic puzzle that immediately sparked our enthusiasm.
+
+Our team is particularly passionate about resolving complex algorithmic problems, and the specific requirement of guaranteeing that the simplified polygon overestimates the original shape adds an intriguing constraint that sets it apart from standard line reduction algorithms like Ramer-Douglas-Peucker or Visvalingam-Whyatt. The fact that existing algorithms often struggle with this overestimation, especially for concave polygons, makes this a truly compelling challenge.
+
+We are also highly motivated by the opportunity to focus on optimizing algorithms for efficient implementation. The challenge explicitly mentions the need for the algorithm to be very efficient, as shape extractions should take only a few seconds. This aligns perfectly with our interest in not just finding a solution, but finding a high-performing solution, which is further emphasized by the requirement to implement the final algorithm in Rust for high performance.
+
+---
+
 ## Project Summary
 
 Our project aims to solve the problem of **inefficient data retrieval in ECMWF's Polytope service when dealing with 2D polygons defined by a large number of vertices**. Many existing line reduction algorithms cannot consistently overestimate the approximated shape, especially for concave polygons.
